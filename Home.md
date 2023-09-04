@@ -27,7 +27,7 @@
 ![Screen Shot 2023-08-02 at 11 40 41 PM](https://github.com/ari99/coding_challenges/assets/20653996/56d7e510-f312-419e-9bf0-1a323a6aa6f9)
 
 ## answer5.py
-### https://leetcode.com/submissions/detail/10179759
+### https://leetcode.com/submissions/detail/1017975962
 ![Screen Shot 2023-08-24 at 11 11 13 PM](https://github.com/ari99/coding_challenges/assets/20653996/a03bffc3-2c9d-4619-b490-dd8269ae743e)
-62
+
 
